@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Cygnet ICT Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>" />
+</head> -->
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+        <img src="logo_white2 (1).png" alt="photo">
+      <!-- <div class="nav-logo-icon">C</div>
+      <span class="nav-logo-text">Cygnet <span>ICT</span></span> -->
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="login-toggle"><span></span> Sign In <span class="chevron">▾</span></button>
+      <div class="login-dropdown">
+        <h4>Welcome back</h4>
+        <p>Sign in to your Cygnet portal</p>
+        <form id="loginForm" novalidate>
+          <div class="form-field form-group">
+            <label for="loginUsername">Username</label>
+            <input id="loginUsername" type="text" placeholder="Enter username" required />
+            <span class="form-error">Please enter your username</span>
+          </div>
+          <div class="form-field form-group">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" placeholder="••••••••" required />
+            <span class="form-error">Password must be at least 6 characters</span>
+          </div>
+          <button type="submit" class="btn btn-primary login-btn-full">Sign In →</button>
+        </form>
+        <p class="login-footer">No account? <a href="contact.html">Contact us</a></p>
+      </div>
+    </div>
+    <button class="hamburger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div style="background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); padding-top: 70px;">
+  <div class="page-hero reveal">
+    <div class="section-label">Get in Touch</div>
+    <h1>Cygnet ICT Technology</h1>
+    <p>Whether you have a question, need a quote, or want to start a project — we'd love to hear from you.</p>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section>
+  <div class="section">
+    <div class="contact-grid">
+
+      <!-- Info card -->
+      <div class="contact-info-card reveal" data-delay="0">
+        <h3>Contact Information</h3>
+        <p>Reach us through any of the channels below. We typically respond within 2 business hours.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <span>89 Yoruba road, sabon gari, Kano, Nigeria.</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <span>+234 705 326 4396</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <span>oluwaseyiadelajafx@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">⏰</div>
+            <div>
+              <strong>Business Hours</strong>
+              <span>Monday – Friday: 8:00 AM – 6:00 PM WAT<br>Saturday: 9:00 AM – 2:00 PM WAT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social links -->
+        <div class="social-links">
+          <a href="#" class="social-link" title="Facebook">📘</a>
+          <a href="#" class="social-link" title="Instagram">📷</a>
+          <a href="#" class="social-link" title="Twitter/X">🐦</a>
+          <a href="#" class="social-link" title="LinkedIn">💼</a>
+          <a href="#" class="social-link" title="WhatsApp">💬</a>
+        </div>
+
+        <!-- Quick response badges -->
+        <div style="margin-top:28px;padding-top:24px;border-top:1px solid var(--glass-border)">
+          <div style="font-size:.75rem;font-weight:600;color:var(--gray-2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px">Response Time</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div style="background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:6px 14px;font-size:.78rem;color:var(--white);display:flex;align-items:center;gap:6px">
+              <span style="color:#22d3a5">●</span> Email: ~2 hrs
+            </div>
+            <div style="background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:6px 14px;font-size:.78rem;color:var(--white);display:flex;align-items:center;gap:6px">
+              <span style="color:var(--gold)">●</span> Phone: Instant
+            </div>
+            <div style="background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:6px 14px;font-size:.78rem;color:var(--white);display:flex;align-items:center;gap:6px">
+              <span style="color:var(--cyan)">●</span> WhatsApp: ~30 min
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <div class="contact-form-card reveal" data-delay="150">
+        <h3>Send Us a Message</h3>
+        <p>Fill in the form below and our team will get back to you shortly.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input id="firstName" type="text" placeholder="Emeka" required />
+              <span class="form-error">First name is required</span>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input id="lastName" type="text" placeholder="Okafor" required />
+              <span class="form-error">Last name is required</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="emeka@company.com" required />
+            <span class="form-error">Please enter a valid email address</span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input id="phone" type="tel" placeholder="+234 803 000 0000" />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service of Interest</label>
+            <select id="service">
+              <option value="" disabled selected>Select a service…</option>
+              <option>Computer Sales</option>
+              <option>Web Development</option>
+              <option>SMS Marketing</option>
+              <option>Bill Payment</option>
+              <option>ICT Consultancy</option>
+              <option>Technical Support</option>
+              <option>Other / General Enquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell us about your project, question, or requirement…" required></textarea>
+            <span class="form-error">Please enter your message</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+            Send Message →
+          </button>
+        </form>
+
+        <div class="form-success">
+          <div class="success-icon">✅</div>
+          <h4>Message Sent Successfully!</h4>
+          <p>Thank you for reaching out. One of our team members will contact you within 2 business hours.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="map-section reveal">
+  <div style="margin-bottom:20px">
+    <div class="section-label">Our Location</div>
+    <h3 style="font-family:var(--font-display);font-size:1.4rem;color:var(--white);margin-top:8px">Find Us on the Map</h3>
+  </div>
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.730248697888!2d3.4168!3d6.4281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sVictoria+Island%2C+Lagos!5e0!3m2!1sen!2sng!4v1620000000000!5m2!1sen!2sng"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Cygnet ICT Solutions — Victoria Island, Lagos"
+    ></iframe>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section style="background: linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);">
+  <div class="section">
+    <div class="section-header center reveal">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Common Questions</h2>
+    </div>
+    <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:16px">
+
+      <details class="service-card reveal" style="cursor:pointer" data-delay="0">
+        <summary style="font-family:var(--font-display);font-weight:700;color:var(--white);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          How quickly can you deliver computers after purchase?
+          <span style="color:var(--cyan);font-size:1.2rem">+</span>
+        </summary>
+        <p style="margin-top:14px;font-size:.87rem;color:var(--gray-2);line-height:1.7">For in-stock items, we typically deliver within 24–48 hours across Lagos. For bulk or custom orders, lead time is 3–5 working days. We also offer same-day pickup from our Victoria Island office.</p>
+      </details>
+
+      <details class="service-card reveal" style="cursor:pointer" data-delay="60">
+        <summary style="font-family:var(--font-display);font-weight:700;color:var(--white);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Do you offer website hosting?
+          <span style="color:var(--cyan);font-size:1.2rem">+</span>
+        </summary>
+        <p style="margin-top:14px;font-size:.87rem;color:var(--gray-2);line-height:1.7">Yes! All websites we develop come with optional hosting packages. We offer shared hosting, VPS, and dedicated server options depending on your traffic and performance needs. Domain registration is also available.</p>
+      </details>
+
+      <details class="service-card reveal" style="cursor:pointer" data-delay="120">
+        <summary style="font-family:var(--font-display);font-weight:700;color:var(--white);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          What networks does your SMS platform support?
+          <span style="color:var(--cyan);font-size:1.2rem">+</span>
+        </summary>
+        <p style="margin-top:14px;font-size:.87rem;color:var(--gray-2);line-height:1.7">Our bulk SMS platform supports all major Nigerian networks: MTN, Airtel, Glo, and 9mobile. We guarantee 99%+ delivery rates and real-time delivery reports for all campaigns.</p>
+      </details>
+
+      <details class="service-card reveal" style="cursor:pointer" data-delay="180">
+        <summary style="font-family:var(--font-display);font-weight:700;color:var(--white);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Do you offer payment plans for hardware purchases?
+          <span style="color:var(--cyan);font-size:1.2rem">+</span>
+        </summary>
+        <p style="margin-top:14px;font-size:.87rem;color:var(--gray-2);line-height:1.7">Yes, we offer flexible instalment plans for corporate and bulk orders. Contact our sales team to discuss options tailored to your procurement cycle and budget requirements.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <!-- <div class="footer-logo">
+          <div class="footer-logo-icon">C</div>
+          <span class="footer-logo-text">Cygnet <span>ICT</span></span> -->
+
+        </div>
+        <p>Empowering individuals and businesses across Nigeria with innovative ICT solutions — from hardware to digital transformation.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link">📘</a>
+          <a href="#" class="social-link">📷</a>
+          <a href="#" class="social-link">🐦</a>
+          <a href="#" class="social-link">💼</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item"><span>📍</span><span>89 Yoruba road, sabon gari, Kano, Nigeria.</span></div>
+        <div class="footer-contact-item"><span>📞</span><span>+234 705 326 4396</span></div>
+        <div class="footer-contact-item"><span>✉️</span><span>oluwaseyiadelajafx@gmail.com</span></div>
+        <div class="footer-contact-item"><span>⏰</span><span>Mon – Fri: 8am – 6pm WAT</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Cygnet ICT Solutions. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const style = document.createElement('style');
+  style.textContent = `@keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}`;
+  document.head.appendChild(style);
+</script>
+<script src="script.js"></script>
+</body>
+</html>
